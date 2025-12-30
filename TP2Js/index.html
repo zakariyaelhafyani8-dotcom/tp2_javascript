@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>TP 1 JavaScript</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>TP 1 JavaScript</h1>
+
+<!-- 1 Carousel -->
+<section>
+<h2>1. Carousel</h2>
+
+<img id="carousel" src="images/imag1.jpg">
+<br>
+<div class="btnCarou">
+  <button class="btns" onclick="prev()"><-Précédent</button>
+  <button class="btns" onclick="next()">Suivant-></button>
+</div>
+
+</section>
+
+<!-- 2 Menu -->
+<section>
+<h2>2. Menu déroulant</h2>
+
+<h3 onclick="toggleMenu()" style="cursor:pointer">Menu</h3>
+<div id="menu" class="menu-content">
+  <p>Élément 1</p>
+  <p>Élément 2</p>
+</div>
+</section>
+
+<!-- 3 To-do List -->
+<section>
+<h2>3. To-Do List</h2>
+
+<input type="text" id="taskInput" placeholder="Ajouter une tâche...">
+  <button class="btns" id="addBtn">Ajouter</button>
+
+  <ul id="taskList"></ul>
+</section>
+
+<!-- 4 Modal -->
+<section>
+<h2>4. Modal</h2>
+
+<button class="btns" onclick="openModal()">Ouvrir</button>
+
+<div id="modal" class="modal">
+  <p>Bonjour !</p>
+  <button class="btns" onclick="closeModal()">Fermer</button>
+</div>
+</section>
+
+<!-- 5 Filtrage -->
+<section>
+<h2>5. Filtre</h2>
+
+<input oninput="filterList()" id="search" placeholder="Rechercher…">
+
+<ul id="products">
+  <li>Apple</li>
+  <li>Banana</li>
+  <li>Orange</li>
+  <li>Mango</li>
+</ul>
+</section>
+
+<!-- 6 Responsive -->
+<section>
+<h2>6. Responsive JS</h2>
+
+<h3 id="msg"></h3>
+</section>
+
+<!-- 7 Progress bar -->
+<section>
+<h2>7. Barre de progression</h2>
+
+<div class="bar">
+  <div id="fill" class="fill"></div>
+</div>
+<br>
+<button class="btns" onclick="startProgress()">Démarrer</button>
+</section>
+
+<!-- 8 Drag Drop -->
+<section>
+<h2>8. Drag & Drop</h2>
+
+<div class="container">
+
+    <div class="dropZone" id="zone1">
+      <h3>À déplacer</h3>
+      <div class="item" draggable="true">Élément 1</div>
+      <div class="item" draggable="true">Élément 2</div>
+      <div class="item" draggable="true">Élément 3</div>
+    </div>
+
+    <div class="dropZone" id="zone2">
+      Déposer ici
+    </div>
+</section>
+
+<!-- 9 Dark Mode -->
+<section>
+<h2>9. Thème Clair / Sombre</h2>
+
+<button class="btns" onclick="toggleTheme()">Changer thème</button>
+</section>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

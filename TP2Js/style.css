@@ -1,0 +1,136 @@
+body {
+  font-family: Arial;
+  margin: 20px;
+}
+section {
+  border: 1px solid #aaa;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+h2 {
+  margin-top: 0;
+}
+
+.btns{
+  color: white;
+  background-color: #28a745;
+  border-radius: 8px;
+  
+}
+
+.btns:hover{
+  box-shadow: 2px 2px 2px gray;
+  background-color: #009f25;
+}
+
+#carousel {
+  width: 300px;
+  height: 200px;
+  display: block;
+  margin: auto;
+}
+
+.btnCarou{
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-content {
+  display: none;
+}
+.menu-content.open {
+  display: block;
+}
+
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 30%;
+  left: 35%;
+  background: white;
+  padding: 20px;
+  border: 1px solid black;
+}
+
+.bar {
+  width: 300px;
+  height: 20px;
+  border: 1px solid;
+}
+.fill {
+  height: 100%;
+  width: 0;
+  background: green;
+}
+
+.box {
+  width: 200px;
+  height: 200px;
+  border: 1px solid;
+  margin: 10px;
+  display: inline-block;
+  vertical-align: top;
+}
+.item {
+  padding: 10px;
+  background: lightblue;
+  margin: 5px;
+}
+
+
+body.dark {
+  background: #222;
+  color: white;
+}
+.container{
+  display: flex;
+  gap: 40px;
+}
+
+.dropZone{
+  width: 220px;
+  min-height: 250px;
+  border: 2px dashed gray;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+}
+
+.item{
+  background: #28a745;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 8px 0;
+  cursor: grab;
+}
+
+.dropZone.over{
+  background: #b0c8d8;
+}
+
+
+body{
+  font-family: Arial;
+}
+
+#taskInput{
+  padding: 8px;
+  width: 250px;
+}
+
+button{
+  padding: 8px;
+  margin-left: 5px;
+}
+
+li{
+  margin: 8px 0;
+}
+
+.done{
+  text-decoration: line-through;
+  color: gray;
+}
